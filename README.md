@@ -6,7 +6,7 @@
 
 在 Windows 上按画面查找重复和相似的照片、视频。文件留在本机。
 
-**[下载 Windows 版](https://tt.ewtec.cn/)** · [使用手册](https://tt.ewtec.cn/m.html) · [界面开发笔记](docs/boyo.md) · [English](README.en.md)
+**[下载 Windows 版（官网）](https://tt.ewtec.cn/)** · [GitHub Releases](https://github.com/mbtwks/tutucmp/releases/latest) · [更新日志](CHANGELOG.md) · [使用手册](https://tt.ewtec.cn/m.html) · [界面开发笔记](docs/boyo.md) · [English](README.en.md)
 
 Built with [Boyo](https://github.com/mbtwks/boyo) · C++ · XML
 
@@ -48,4 +48,4 @@ Built with [Boyo](https://github.com/mbtwks/boyo) · C++ · XML
 
 欢迎通过本仓库的 Issues 报告问题或提出建议。请注明软件版本、Windows 版本、复现步骤和预期结果。公开截图前请遮挡私人照片、完整路径和注册信息。
 
-本仓库用于展示图图比较和提供使用说明，不包含产品源码或安装包。产品、图标和截图的权利归各自权利人所有。Boyo 的 [MIT 许可](https://github.com/mbtwks/boyo/blob/main/LICENSE) 适用于该库，不授权分发图图比较。
+本仓库用于展示图图比较和提供使用说明，安装包通过官网和 GitHub Releases 分发。产品、图标和截图的权利归各自权利人所有。Boyo 的 [MIT 许可](https://github.com/mbtwks/boyo/blob/main/LICENSE) 适用于该库，不授权分发图图比较。

@@ -6,7 +6,7 @@
 
 Find duplicate and similar photos and videos locally on Windows.
 
-**[Download for Windows](https://tt.ewtec.cn/)** · [Manual (中文)](https://tt.ewtec.cn/m.html) · [UI notes (中文)](docs/boyo.md) · [简体中文](README.md)
+**[Download for Windows (official site)](https://tt.ewtec.cn/)** · [GitHub Releases](https://github.com/mbtwks/tutucmp/releases/latest) · [Changelog](CHANGELOG.md) · [Manual (中文)](https://tt.ewtec.cn/m.html) · [UI notes (中文)](docs/boyo.md) · [简体中文](README.md)
 
 Built with [Boyo](https://github.com/mbtwks/boyo) · C++ · XML
 
@@ -44,4 +44,4 @@ Explore the [showcase source](https://github.com/mbtwks/boyo/tree/main/examples/
 
 Please include your Windows version, app version and steps to reproduce when filing an issue. Remove private images, paths and registration details from screenshots.
 
-This repository contains product information and documentation. It does not include the application source or installer. The [Boyo MIT license](https://github.com/mbtwks/boyo/blob/main/LICENSE) covers the library only. Rights to the application and its artwork remain with their respective owners.
+This repository contains product information and documentation. Installers are distributed through the official website and GitHub Releases. The [Boyo MIT license](https://github.com/mbtwks/boyo/blob/main/LICENSE) covers the library only. Rights to the application and its artwork remain with their respective owners.
